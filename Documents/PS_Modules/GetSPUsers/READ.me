@@ -1,0 +1,41 @@
+# GetSPUsers PowerShell Module
+
+A high‑performance, enterprise‑grade PowerShell module for generating SharePoint Online user access reports.  
+Designed for eDiscovery, compliance, and tenant‑wide access auditing.
+
+This module includes:
+
+- ⚡ **Parallel processing** using runspaces  
+- 🔁 **429‑aware retry logic** with exponential backoff  
+- 🧵 **Thread‑safe logging**  
+- 🔐 **Automatic admin add/remove** (only where needed)  
+- 📊 **Custodian access reporting**  
+- 🧠 **Optimal thread count detection**  
+- 🧪 **Pester test suite**  
+
+---
+
+## 🚀 Features
+
+### ✔ Parallel Processing
+Processes thousands of SharePoint sites in minutes using a custom runspace pool.
+
+### ✔ Intelligent Retry Logic
+Automatically retries throttled SPO calls (HTTP 429) with exponential backoff.
+
+### ✔ Thread‑Safe Logging
+All threads enqueue log entries to a central writer job.
+
+### ✔ Admin Rights Automation
+- Adds admin rights only where needed  
+- Removes admin rights only where they were added  
+
+### ✔ Custodian Access Matching
+Efficiently identifies which custodians have access to which sites.
+
+---
+
+## 📦 Installation
+
+### Option 1 — Install from ZIP
+Extract the ZIP so the folder structure looks like:
