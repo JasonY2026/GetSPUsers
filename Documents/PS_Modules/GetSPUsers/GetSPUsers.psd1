@@ -22,9 +22,6 @@
 
     # Minimum version of the PowerShell engine required
     PowerShellVersion = '5.1'
-	
-	# Project Uri
-	ProjectUri		  = 'https://github.com/JasonY2026/GetSPUsers'
 
     # Functions to export
     FunctionsToExport = @(
